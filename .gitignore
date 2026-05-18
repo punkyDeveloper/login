@@ -1,0 +1,14 @@
+node_modules/
+cypress/fixtures/credentials.json
+cypress/videos/
+cypress/screenshots/
+.env
+.env.local
+
+# Python / recaptcha tests
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+recaptcha/reports/
+*.mp3

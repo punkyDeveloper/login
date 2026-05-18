@@ -1,0 +1,24 @@
+{
+  "name": "login-tests",
+  "version": "1.0.0",
+  "description": "E2E login tests for CodetiqaERP",
+  "license": "ISC",
+  "type": "commonjs",
+  "scripts": {
+    "test": "cypress run",
+    "test:headed": "cypress run --headed",
+    "test:open": "cypress open",
+    "test:login": "cypress run --spec 'cypress/e2e/login.cy.js'",
+    "test:login:headed": "cypress run --spec 'cypress/e2e/login.cy.js' --headed",
+    "test:recaptcha": "cypress run --spec 'cypress/e2e/recaptcha-login.cy.js'",
+    "test:recaptcha:headed": "cypress run --spec 'cypress/e2e/recaptcha-login.cy.js' --headed"
+  },
+  "devDependencies": {
+    "cypress": "^14.5.4"
+  },
+  "dependencies": {
+    "axios": "^1.16.1",
+    "form-data": "^4.0.5",
+    "puppeteer": "^25.0.4"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "emailPersisted": "",
+  "persist": false,
+  "isAuthenticated": true,
+  "authToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJOYW1lIjoiU2FudGlhZ28iLCJFbWFpbCI6InNhbnRpYWdvLmhlcm5hbmRlekBjYWRlbmEuY29tLmNvIiwiVXNlcklkIjoiTVRBME5qYz0iLCJqdGkiOiJiMGYxMjJhYi0yYjgyLTQ4OTMtOGMyNC1mYzVkYTlmOTg4NmYiLCJuYmYiOjE3ODAzNjI1ODIsImV4cCI6MTc4MDM2OTc4MiwiaXNzIjoibG9jYWxob3N0IiwiYXVkIjoidXNlcnMifQ.BwglN2dv4PzS2oLFV86ilKFKOSt7dkfebJ4pqCvAkSI",
+  "expiresIn": "2026-06-02T03:09:42+00:00",
+  "refreshToken": "eyJhbGciOiJSUzI1NiIsImtpZCI6InVfQkl1UHdyMV9rV3hUdHhtQ0ZpbXNKTHQtVjJOYUFyUGJqTTNQLUtTRkEiLCJ0eXAiOiJKV1QifQ.eyJOYW1lIjoiU2FudGlhZ28iLCJFbWFpbCI6InNhbnRpYWdvLmhlcm5hbmRlekBjYWRlbmEuY29tLmNvIiwiVXNlcklkIjoiTVRBME5qYz0iLCJqdGkiOiJkZGFiNDY4NC1kOGNjLTRhMDktYjllZS1lMDM5Zjk1YzFiNTMiLCJuYmYiOjE3ODAzNjI1ODIsImV4cCI6MTc4MTY1ODU4MiwiaXNzIjoibG9jYWxob3N0IiwiYXVkIjoidXNlcnMifQ.EiFVjK8vxfmXYKhY24CrN7fY8CpkCs3o7vZT-meShcEwRE36Y7yF7GlDVxv5VkIjWkoV-6VW-KqY7BNpuko6sGlQZ6Efkrkj2ek5y73v_dsvFIgm5TEM-baibJAqDltDAR36kw250PZP4A571rx6bP4yTdyBOTEjgQYEv8ZfdnwGKlTEcDIoasy8W0-bA7NuANitPFGDvzSPVd5HRAH_-ehFLXxU4EWApodPe31sOn800VEbcQ3ionP4eHj_5JvAKPq-v5f25nssCPraq7YytT80qnmhdcil6hYMcQBLq2ybdEak4ZXpjfF_Xiw3WUkMmvWrN0Vh1Vu8X6vwtEbLlA",
+  "inactivityTimeoutMilliseconds": 14400000,
+  "showAlert": false,
+  "area": {
+    "areaId": "a6dbbd11-86c7-4c4e-aab4-8b76c33ad0f6",
+    "name": "Tecnología - Transversal",
+    "bussinessLineId": "00000000-0000-0000-0000-000000000000",
+    "costCenter": null,
+    "createAt": null,
+    "updateAt": null,
+    "bussinessAndArea": null
+  },
+  "userInfo": {
+    "userId": 10467,
+    "name": "Santiago",
+    "mail": "santiago.hernandez@cadena.com.co",
+    "enabled": 1,
+    "phoneNumber": "573505663435",
+    "email": null,
+    "roleId": 1,
+    "ocuppation": "prueba",
+    "lastName": "Hernandez",
+    "customerId": "10b1a335-4aad-4e2b-b6b0-13372f743176",
+    "nit": "890930534",
+    "nameCustomer": "Cadena S.A",
+    "description": "",
+    "rolId": 1,
+    "nameRol": "Administrador",
+    "type": "admin",
+    "enabledCountry": "[{\"code\": \"mx\", \"min\": 12}, {\"code\": \"co\", \"min\": 12},{\"code\": \"sv\", \"min\": 11}]",
+    "utc": -5,
+    "timeZone": "America/Bogota",
+    "emailChannel": "email-channel-soketlabs",
+    "sendCCM": "Active"
+  }
+}

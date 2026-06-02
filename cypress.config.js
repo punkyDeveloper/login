@@ -8,6 +8,7 @@ module.exports = defineConfig({
     specPattern: 'cypress/e2e/**/*.cy.{js,jsx}',
     supportFile: 'cypress/support/e2e.js',
     fixturesFolder: 'cypress/fixtures',
+    chromeWebSecurity: false,
     viewportWidth: 1280,
     viewportHeight: 720,
     defaultCommandTimeout: 8000,
